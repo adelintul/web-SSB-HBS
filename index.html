@@ -1,61 +1,111 @@
 <!DOCTYPE html>
 <html>
 <head>
+    <meta charset="UTF-8">
     <title>SSB HBS</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<div class="container">
+<div class="wrapper">
 
-    <h1>Form Data Pemain SSB HBS</h1>
+    <!-- SIDEBAR -->
+    <div class="sidebar">
 
-    <form id="formPemain">
-
-        <label>Nama</label>
-        <input type="text" id="nama">
-
-        <label>Tanggal Lahir</label>
-        <input type="date" id="tgl">
-
-        <label>Posisi</label>
-        <input type="text" id="posisi">
-
-        <label>Umur</label>
-        <input type="number" id="umur">
-
-        <label>No HP</label>
-        <input type="text" id="hp">
-
-        <label>Jenis Kelamin</label>
-        <div class="radio-group">
-            <input type="radio" name="jk" value="Laki-laki"> Laki-laki
-            <input type="radio" name="jk" value="Perempuan"> Perempuan
+        <!-- Logo dan Judul -->
+        <div class="logo-area">
+            <img src="logo.png" alt="Logo SSB">
+            <h2>SSB HBS</h2>
         </div>
 
-        <button type="button" onclick="tambahData()">Simpan</button>
+        <ul class="menu">
+            <li>Dashboard</li>
+            <li class="active">Data Pemain</li>
+            <li>Pendaftaran</li>
+            <li>Pelatih</li>
+            <li>Absensi</li>
+            <li>Pembayaran</li>
+            <li>Pengumuman & Jadwal</li>
+            <li>Laporan</li>
+            <li>Profil Saya</li>
+        </ul>
 
-    </form>
+        <!-- Logout -->
+        <div class="logout">
+            Logout
+        </div>
 
-    <hr>
+    </div>
 
-    <h2>Data Pemain</h2>
+    <!-- MAIN CONTENT -->
+    <div class="main-content">
 
-    <table id="tabel">
-        <tr>
-            <th>Nama</th>
-            <th>Tanggal Lahir</th>
-            <th>Posisi</th>
-            <th>Umur</th>
-            <th>No HP</th>
-            <th>Jenis Kelamin</th>
-            <th>Aksi</th>
-        </tr>
-    </table>
+        <h1>Data Pemain SSB HBS</h1>
 
+        <div class="content-box">
+
+            <!-- KIRI : DATA PEMAIN -->
+            <div class="data-section">
+                <h3>Data Pemain</h3>
+                <table>
+                    <tr>
+                        <th>Nama</th>
+                        <th>Tanggal Lahir</th>
+                        <th>Posisi</th>
+                        <th>Umur</th>
+                        <th>No HP</th>
+                        <th>Foto</th>
+                        <th>Jenis Kelamin</th>
+                        <th>Kelola</th>
+                    </tr>
+                </table>
+            </div>
+
+            <!-- KANAN : FORM -->
+            <div class="form-section">
+                <h3>Form Input Pemain</h3>
+
+                <form>
+                    <label>Nama</label>
+                    <input type="text">
+
+                    <label>Tanggal Lahir</label>
+                    <input type="date">
+
+                    <label>Posisi</label>
+                    <select>
+                        <option>-- Pilih Posisi --</option>
+                        <option>Penjaga Gawang</option>
+                        <option>Bek</option>
+                        <option>Gelandang</option>
+                        <option>Penyerang</option>
+                    </select>
+
+                    <label>Umur</label>
+                    <input type="number">
+
+                    <label>No HP</label>
+                    <input type="text">
+
+                    <label>Foto Pemain</label>
+                    <input type="file">
+
+                    <label>Jenis Kelamin</label>
+<div class="radio-group">
+    <input type="radio" name="jk" value="Laki-laki"> Laki-laki
+    <input type="radio" name="jk" value="Perempuan"> Perempuan
 </div>
 
-<script src="script.js"></script>
+                    <button type="submit">Simpan</button>
+                </form>
 
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+<script src="script.js"></script>
 </body>
 </html>
