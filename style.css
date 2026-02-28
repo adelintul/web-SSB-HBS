@@ -1,0 +1,166 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #dcdcdc; /* lebih gelap dari sebelumnya */
+}
+
+.wrapper {
+    display: flex;
+}
+
+/* ================= SIDEBAR ================= */
+
+.sidebar {
+    width: 240px;
+    height: 100vh;
+    background: linear-gradient(to bottom, #111, #1a1a1a);
+    color: white;
+    position: relative;
+    padding-top: 20px;
+}
+
+/* Logo area */
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 20px;
+    margin-bottom: 30px;
+}
+
+.logo-area img {
+    width: 40px;
+    height: 40px;
+}
+
+.logo-area h2 {
+    font-size: 18px;
+}
+
+/* Menu */
+.menu {
+    list-style: none;
+}
+
+.menu li {
+    padding: 12px 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.menu li:hover {
+    background-color: #333;
+}
+
+.menu .active {
+    background-color: #c40000;
+}
+
+/* Logout */
+.logout {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+    background-color: #8b0000;
+    text-align: center;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.logout:hover {
+    background-color: #a80000;
+}
+
+/* ================= MAIN CONTENT ================= */
+
+.main-content {
+    flex: 1;
+    padding: 30px;
+}
+
+.main-content h1 {
+    margin-bottom: 20px;
+}
+
+.content-box {
+    display: flex;
+    gap: 20px;
+}
+
+/* Data Section */
+.data-section {
+    flex: 2;
+    background-color: #f5f5f5;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.data-section table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.data-section th {
+    background-color: #e0e0e0;
+    padding: 10px;
+    font-size: 14px;
+}
+
+.data-section td {
+    padding: 8px;
+    border-bottom: 1px solid #ccc;
+}
+
+/* Form Section */
+.form-section {
+    flex: 1;
+    background-color: #f5f5f5;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.form-section form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-section label {
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.form-section input,
+.form-section select {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.radio-group {
+    margin-top: 5px;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #c40000;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #a80000;
+}
